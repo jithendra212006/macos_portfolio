@@ -17,7 +17,7 @@ const Navbar = () => {
         <Image src="/images/logo.svg" alt="logo" width={15} height={15} />
         <p className="font-bold">{`Jithendra's Portfolio`}</p>
 
-        <ul className="font-semibold">
+        <ul>
           {navLinks.map((link: NavLink) => (
             <li key={link.id}>
               <p>{link.name}</p>
@@ -26,7 +26,7 @@ const Navbar = () => {
         </ul>
       </div>
 
-      <div className="ml-210">
+      <div className="ml-205">
         <ul>
           {navIcons.map(({ id, img }) => (
             <li key={id}>

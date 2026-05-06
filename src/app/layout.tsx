@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Jithendran's PORTFOLIO",
+  title: "Jithendra's PORTFOLIO",
   description: "Welcome to my PORTFOLIO",
 };
 
